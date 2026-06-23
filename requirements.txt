@@ -1,0 +1,6 @@
+# minion (coding agent) needs:
+openai>=1.30
+httpx>=0.27
+
+# researcher (research agent) additionally needs:
+tavily-python>=0.5
